@@ -5,6 +5,7 @@ import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import ServicesGrid from "./components/ServicesGrid";
 import CTABanner from "./components/CTABanner";
+import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
 import EarlyAccessModal from "./components/EarlyAccessModal";
 import SuccessModal from "./components/SuccessModal";
@@ -29,6 +30,7 @@ export default function Home() {
         <HeroSection onOpenModal={openModal} />
         <ServicesGrid />
         <CTABanner onOpenModal={openModal} />
+        <ContactSection />
       </main>
 
       <Footer />
