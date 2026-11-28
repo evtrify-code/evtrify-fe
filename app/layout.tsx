@@ -17,6 +17,21 @@ const stackSans = Stack_Sans_Headline({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://evtrify.com"),
+  openGraph: {
+    siteName: "Evtrify",
+    type: "website",
+    images: [
+      {
+        url: "/landing/movement.png",
+        alt: "Evtrify EV Mobility",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/landing/movement.png"],
+  },
   title: "Evtrify — The Smart Way To Find EV Services",
   description:
     "Nigeria's first all-in-one ecosystem for the EV revolution. Find charging stations, verified EV technicians, service workshops and more.",
