@@ -34,7 +34,7 @@ export default function DeleteAccountPage() {
             <section aria-labelledby="email-request">
               <h2 id="email-request" className={headingClass}>Option 2: Request deletion by email</h2>
               <p className="mt-3">
-                Send an email to <a className={linkClass} href="mailto:privacy@evtrify.com?subject=Delete%20my%20account">privacy@evtrify.com</a> from the email address or phone number registered on your account, with the subject &quot;Delete my account&quot;. Include your full name and the registered phone number. We will confirm your request within 7 days.
+                Send an email to <a className={linkClass} href="mailto:info@evtrify.com?subject=Delete%20my%20account">info@evtrify.com</a> from the email address or phone number registered on your account, with the subject &quot;Delete my account&quot;. Include your full name and the registered phone number. We will confirm your request within 7 days.
               </p>
             </section>
             <section aria-labelledby="what-happens">
@@ -50,11 +50,11 @@ export default function DeleteAccountPage() {
             </section>
             <section aria-labelledby="partial-deletion">
               <h2 id="partial-deletion" className={headingClass}>Delete some data without closing your account</h2>
-              <p className="mt-3">You can ask us to delete specific data, such as location history or marketing preferences, by emailing <a href="mailto:privacy@evtrify.com" className={linkClass}>privacy@evtrify.com</a>.</p>
+              <p className="mt-3">You can ask us to delete specific data, such as location history or marketing preferences, by emailing <a href="mailto:info@evtrify.com" className={linkClass}>info@evtrify.com</a>.</p>
             </section>
             <section aria-labelledby="questions">
               <h2 id="questions" className={headingClass}>Questions</h2>
-              <p className="mt-3">Contact Evtrify Limited at <a href="mailto:privacy@evtrify.com" className={linkClass}>privacy@evtrify.com</a>. Read our full <a href="https://evtrify.com/privacy" className={linkClass}>Privacy Policy</a>.</p>
+              <p className="mt-3">Contact Evtrify Limited at <a href="mailto:info@evtrify.com" className={linkClass}>info@evtrify.com</a>. Read our full <a href="https://evtrify.com/privacy" className={linkClass}>Privacy Policy</a>.</p>
             </section>
           </div>
         </article>

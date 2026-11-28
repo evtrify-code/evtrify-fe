@@ -119,7 +119,7 @@ export default function PrivacyPage() {
             <section className="space-y-3">
               <h2 className="text-[22px] md:text-[24px] font-medium leading-snug">11. Account deletion and contact</h2>
               <p>You can request deletion of your account or specific data. We confirm account deletion requests within 7 days. See our <Link href="/delete-account" className={linkClass}>account deletion instructions</Link> for the full process.</p>
-              <p>For privacy questions and rights requests, contact Evtrify Limited at <a href="mailto:privacy@evtrify.com" className={linkClass}>privacy@evtrify.com</a>. You can also contact the <a href="https://ndpc.gov.ng/" className={linkClass}>Nigeria Data Protection Commission</a>.</p>
+              <p>For privacy questions and rights requests, contact Evtrify Limited at <a href="mailto:info@evtrify.com" className={linkClass}>info@evtrify.com</a>. You can also contact the <a href="https://ndpc.gov.ng/" className={linkClass}>Nigeria Data Protection Commission</a>.</p>
             </section>
           </div>
         </article>

@@ -16,12 +16,12 @@ test("public legal pages are discoverable and cross-linked", () => {
     assert.match(html(route), /href="\/delete-account"/);
   }
   assert.match(html("delete-account"), /href="\/"/);
-  assert.match(html("delete-account"), /href="mailto:privacy@evtrify\.com\?subject=Delete%20my%20account"/);
+  assert.match(html("delete-account"), /href="mailto:info@evtrify\.com\?subject=Delete%20my%20account"/);
   assert.match(html("delete-account"), /href="https:\/\/evtrify\.com\/privacy"/);
 });
 
 test("privacy policy covers website and app data with consistent retention", () => {
-  for (const text of ["Evtrify Limited", "Google Forms", "Paystack", "Location:", "charging sessions", "Nigeria Data Protection Act 2023", "Nigeria Data Protection Commission", "within 30 days", "up to 6 years", "up to 24 months", "up to 12 months", "within 7 days", "privacy@evtrify.com"]) {
+  for (const text of ["Evtrify Limited", "Google Forms", "Paystack", "Location:", "charging sessions", "Nigeria Data Protection Act 2023", "Nigeria Data Protection Commission", "within 30 days", "up to 6 years", "up to 24 months", "up to 12 months", "within 7 days", "info@evtrify.com"]) {
     assert.ok(html("privacy").includes(text), text);
   }
 });
